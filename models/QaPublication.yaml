@@ -1,0 +1,3 @@
+name: QaPublication
+instanceOf: Core:Model
+version: latest
