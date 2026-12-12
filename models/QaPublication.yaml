@@ -1,3 +1,6 @@
 name: QaPublication
 instanceOf: Core:Model
+elements:
+  - name: Commande
+    instanceOf: Core:Class
 version: latest
